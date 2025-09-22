@@ -21,5 +21,6 @@ This repository contains results and notes from a local network port scan perfor
 # Command used (example from my scan)
 nmap -Pn <target-subnet> -oN port-scan-output.txt
 
+![port scan](https://github.com/user-attachments/assets/191d0fcc-9e4b-48c0-94cc-7f01c52fad20)
 
 
