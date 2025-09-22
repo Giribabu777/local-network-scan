@@ -20,6 +20,7 @@ This repository contains results and notes from a local network port scan perfor
 ```bash
 # Command used (example from my scan)
 nmap -Pn <target-subnet> -oN port-scan-output.txt
+![port scan](https://github.com/user-attachments/assets/65886c60-3d38-4861-b076-fa9aab0b3fb7)
 
 
 
